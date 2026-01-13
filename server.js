@@ -19,5 +19,7 @@ app.use(
 app.use("/", authRoutes);
 
 app.listen(3000, () => {
-  console.log("Server running at http://localhost:3000");
+  console.log("Server running at http://localhost:3000")
+  console.log("Login at http://localhost:3000/login");
+  console.log("Register at http://localhost:3000/register");
 });
